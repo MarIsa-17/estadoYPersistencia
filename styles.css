@@ -1,0 +1,54 @@
+html, body {
+    height: 90%;
+    margin: 0; 
+}
+body{
+    background-color: #eeeaee;
+    font-family: Inter;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+h1{
+    color:#75abab ;
+}
+
+form{
+    background-color: #323e4a;
+    padding: 50px 30px;
+    border-radius: 15px;
+    color: white;
+    font-size: 0.9rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form div{
+    margin-bottom: 25px;
+}
+
+input{
+    border-radius: 8px;
+    border: none;
+    padding: 5px;
+
+}
+
+#ingresar{
+    border-radius: 5px;
+    border: none;
+    padding: 5px 20px;
+    background-color: #75abab;
+    color: white;
+    font-weight: 500;
+    box-shadow: 4px 4px 8px #232b33;
+}
+#ingresar:hover{
+    transform: scale(1.1);
+}
+#ingresar:Active{
+    box-shadow: inset -4px -4px 8px #547a7a;
+}
